@@ -10,3 +10,5 @@
 *.sqlite
 *.parquet
 .env*
+# The local configuration script (token and keys) that the page reads when opened from disk.
+konfig.js
